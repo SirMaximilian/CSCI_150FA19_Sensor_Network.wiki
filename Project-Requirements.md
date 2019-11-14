@@ -16,3 +16,6 @@
 * nodes will need to be able to respond to web requests to for data
 
 # Mobile
+*Mobile app will need to display an error message if it cannot successfully pull the data
+*Mobile app will need to parse and display the data from the server from the JSON format
+*Mobile App will need to allow the user to change how the user observes the temperature data (i.e. °F/°C)

@@ -78,3 +78,14 @@ TITLE: Auth Tokens
 DESC: A unique auth token should be created and given to a user once they have successfully logged in. The token should last no longer than 90 minutes (subject to change) before expiring. The Auth tokens must be supplied in order to use our data API.
 
 
+
+
+
+
+
+
+class diagram:
+
+https://www.lucidchart.com/invitations/accept/591308d6-1745-4a70-a98b-fbed863b5832
+
+

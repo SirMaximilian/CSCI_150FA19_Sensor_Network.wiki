@@ -45,16 +45,10 @@ ID: FR5
 
 TITLE: Create a graph
 
-DESC: Use the data retrieved from the database and output it as a graph. 
+DESC: Use the data retrieved from the database and output it as a graph. The graph will dynamically update every time the database grabs data from the sensor nodes.
 
 ID: FR6
 
-TITLE: User Login
+TITLE: Current Date and Time
 
-Desc: Upon successful login, a user will be supplied an auth token to use in order to access the data API.
-
-ID: FR7
-
-TITLE: Auth Tokens
-
-DESC: A unique auth token should be created and given to a user once they have successfully logged in. The token should last no longer than 90 minutes (subject to change) before expiring. The Auth tokens must be supplied in order to use our data API.
+Desc: Constantly display the current date and time on screen in PST.

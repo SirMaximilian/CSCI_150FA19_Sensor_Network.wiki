@@ -25,6 +25,17 @@ Description: Data is efficiently grabbed and displayed to the user.
 
 # Hardware
 
+### ID: HNFR1 - Consistent Uptime
+
+Description: Sensor node have to be able to maintain consistent uptime. 
+
+### ID: HNFR2 - Power Efficiency
+
+Description: Sensor node should be able to stay alive using a battery supply.
+
+### ID: HNFR3 - Scalability
+
+Description: Sensor node network can be easily expanded to fit the user's desires.
 
 
 # Mobile

@@ -17,7 +17,7 @@ The plan is to create an application for both Android and iOS. However, the main
 DESC: The application will GET data from the server dynamically 
 #### ID: FR2 - TITLE: Bottom Navigation
 DESC: Allow the user to navigate using the bottom of the screen to view the different sensor data.
-#### ID: FR3 - Title: Side Navigation
+#### ID: FR3 - TITLE: Side Navigation
 DESC: A sidebar that views the user and their profile, as well as the ability to go to various pages for various effects, such as the Profile page, Notifications page, Settings page, and Logoff page.
 #### ID: FR4 - TITLE: Pop-Up Navigation
 DESC: A navigation option that allows a user to select between different node devices.

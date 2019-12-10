@@ -17,3 +17,28 @@ For this project the task(s) that need to be completed is(are):
 * add an LCD display for showing status on sensor nodes
 * add code for improved power management to allow for long term operation on batteries
 * add functionality for control nodes that will be able to interact with other devices. i.e. turn on a fan.
+
+## Functional Requirements
+ID: FR1
+
+TITLE: Interface with Sensors
+
+DESC: The sensor node needs to be able to interface with interface actual sensors.
+
+ID: FR2
+
+TITLE: Processing Sensor Data
+
+DESC: The microcontrollers need to be able to format the data.
+
+ID: FR3
+
+TITLE: Constant Node Network
+
+DESC: Each node needs to be functional and stay connected to one another
+
+ID: FR4
+
+TITLE: Respond Data Request
+
+DESC: Be able to send data to the database when requests are made.

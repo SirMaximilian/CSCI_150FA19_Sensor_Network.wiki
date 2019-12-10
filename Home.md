@@ -12,7 +12,7 @@ The Sensor Node Network is comprised of a system of microcontrollers that will b
 * ADC - Analog to Digital Converter
 * I2C - Inner-Integrated Circuit
 ## Use Case Diagram and Class Diagram
-These diagrams were created using [LucidChart](https://www.lucidchart.com/documents/edit/aff0d50c-3db4-4b34-a3ba-a2418ead1c89/0_0?shared=true).
+These diagrams were created using LucidChart: [Use Case](https://www.lucidchart.com/documents/edit/aff0d50c-3db4-4b34-a3ba-a2418ead1c89/0_0?shared=true) and [Class Diagram](https://www.lucidchart.com/documents/edit/aff0d50c-3db4-4b34-a3ba-a2418ead1c89/0_0?shared=true).
 
 ## Wiki Changes After Review:
 ### Changes to the Wiki

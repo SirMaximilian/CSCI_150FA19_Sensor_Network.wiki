@@ -28,5 +28,15 @@ Description: Data is efficiently grabbed and displayed to the user.
 
 
 # Mobile
+##ID: Mobile NFR1 - Allow User to Register
+Description: This will grant a user the ability to provide a unique registration username and password into the system. Complete with the ability to correctly display error messages received from the server and force the user to re-register with a new username or password.
 
+##ID: Mobile NFR2 - Display Graph
+Description: Create and display a graph that will display the data in a fun way.
+
+##ID: Mobile NFR3 - Data Variability
+Description: Allow the user to change which date and/or sensor the application pulls the value data from.
+
+##ID: Mobile NFR4 - Efficiency
+Description: Don't waste user input or data grabbed from the server.
 

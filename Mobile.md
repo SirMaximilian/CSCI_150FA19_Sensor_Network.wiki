@@ -14,8 +14,17 @@ The software used to create the application will be Android Studio with firmware
 The plan is to create an application for both Android and iOS. However, the main priority for the mobile development side will be creating the Android application. Once the Android application is done, the iOS version will be created and will have the same format as the Android version, or be as similar as possible.
 ### Functional Requirements
 #### ID: FR1
-#### TITLE: 
-#### DESC: 
+#### TITLE: Display Data Dynamically GETed from the Server
+DESC: The application will GET data from the server dynamically 
+#### ID: FR2
+#### TITLE: Bottom Navigation
+DESC: Allow the user to navigate using the bottom of the screen to view the different sensor data.
+#### ID: FR3
+#### TITLE: Side Navigation
+DESC: A sidebar that views the user and their profile, as well as the ability to go to various pages for various effects, such as the Profile page, Notifications page, Settings page, and Logoff page.
+#### ID: FR4
+#### TITLE: Pop-Up Navigation
+DESC: A navigation option that allows a user to select between different node devices.
 
 ## Wireframes
 ### Basic Wireflow

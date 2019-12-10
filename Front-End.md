@@ -15,3 +15,46 @@ Create multiple components for various visualizations of the sensor devices data
 Create user login/authentication components to allow specific users to upload data
 
 Create an elegant user interface allowing users to pick which sensor device data they wish to visualize
+
+## Functional Requirements
+ID: FR1
+
+TITLE: Navigation Bar
+
+DESC: A Navigation Bar to display the title of the project and a link to the home page.
+
+ID: FR2
+
+TITLE: Configuration Sidebar
+
+DESC: A sidebar that pops out to allow the user to change the data that is being displayed.
+
+ID: FR3
+
+TITLE: Vertical Menu
+
+DESC: A vertical menu on the right side of the graph to allow the user to select which node is being displayed.
+
+ID: FR4
+
+TITLE: Grab Data from Database
+
+DESC: Be able to get the data from the database and read it. 
+
+ID: FR5
+
+TITLE: Create a graph
+
+DESC: Use the data retrieved from the database and output it as a graph. 
+
+ID: FR6
+
+TITLE: User Login
+
+Desc: Upon successful login, a user will be supplied an auth token to use in order to access the data API.
+
+ID: FR7
+
+TITLE: Auth Tokens
+
+DESC: A unique auth token should be created and given to a user once they have successfully logged in. The token should last no longer than 90 minutes (subject to change) before expiring. The Auth tokens must be supplied in order to use our data API.
